@@ -13,9 +13,9 @@ export function TechStack() {
   ];
 
   return (
-    <section className="w-full max-w-4xl mx-auto px-6 py-24">
+    <section className="w-full max-w-4xl mx-auto px-4 sm:px-6 py-16 sm:py-24">
       <Reveal>
-        <h2 className="text-2xl md:text-3xl font-bold mb-10 text-center tracking-tight">Technologies We Leverage</h2>
+        <h2 className="text-xl sm:text-2xl md:text-3xl font-bold mb-8 sm:mb-10 text-center tracking-tight">Technologies We Leverage</h2>
       </Reveal>
       <div className="flex flex-wrap justify-center gap-3 md:gap-4">
         {tech.map((item, i) => (
