@@ -17,7 +17,7 @@ export function Contact() {
           </Reveal>
           <Reveal delay={0.1}>
             <p className="text-neutral-400 text-base sm:text-lg">
-              Interested in our AI products or looking to collaborate? Reach out to us.
+              Interested in our AI products or looking to collaborate? Reach out to&nbsp;us.
             </p>
           </Reveal>
         </div>
