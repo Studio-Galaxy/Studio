@@ -55,6 +55,7 @@ export function Products() {
         "Study planning",
       ],
       status: "Currently in development",
+      href: "https://orbit-eosin-six.vercel.app/",
       icon: <Sparkles className="w-6 h-6 text-indigo-400 group-hover:text-indigo-300 transition-colors" />,
       delay: 0.1,
     },
@@ -92,7 +93,7 @@ export function Products() {
       <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
         {products.map((product) => (
           <Reveal key={product.title} delay={product.delay}>
-            <SpotlightCard link={`/products/${product.title.toLowerCase().replace(/ /g, '-')}`}>
+            <SpotlightCard link={('href' in product && product.href) ? product.href as string : `/products/${product.title.toLowerCase().replace(/ /g, '-')}`}>
               <div className="w-14 h-14 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-center mb-8 shadow-inner shadow-white/5 group-hover:bg-white/10 transition-colors duration-500">
                 {product.icon}
               </div>
